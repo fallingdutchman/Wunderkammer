@@ -5,7 +5,7 @@ int main(void){
 	int Sum=0;
 	int Fact=1;
 	
-	printf("ÇëÊäÈë n£º");
+	printf("è¯·è¾“å…¥ nï¼š");
 	
 	scanf("%d",&n);
 	
@@ -14,8 +14,8 @@ int main(void){
 		Fact*=i;
 	}
 	
-	printf("1µ½%dµÄ×ÜºÍÊÇ£º%d\n",n,Sum);
-	printf("1µ½%dµÄ½×³ËÊÇ£º%d",n,Fact);
+	printf("1åˆ°%dçš„æ€»å’Œæ˜¯ï¼š%d\n",n,Sum);
+	printf("1åˆ°%dçš„é˜¶ä¹˜æ˜¯ï¼š%d",n,Fact);
 	
 	return 0;
 }

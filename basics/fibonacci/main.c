@@ -9,7 +9,7 @@ int main(){
 	int res;
 	
 	for(n=1;(res=fib(n))<=1000;n++){
-		printf("%d:%d¡¢",n,res);
+		printf("%d:%dã€",n,res);
 	}
 	
 	return 0;

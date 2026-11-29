@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 
-int is_leap(int year); //I:Äê·İ F:ÅĞ¶ÏÊÇ·ñÎªÈòÄê
+int is_leap(int year); //I:å¹´ä»½ F:åˆ¤æ–­æ˜¯å¦ä¸ºé—°å¹´
 
 
 int main(){

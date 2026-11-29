@@ -11,7 +11,7 @@ int main(void){
 		i++;
 	}
 	
-	printf("1µ½%dµÄÊý×Ö×ÜºÍÎª:%d",n,Sum);
+	printf("1åˆ°%dçš„æ•°å­—æ€»å’Œä¸º:%d",n,Sum);
 	
 	return 0;
 }

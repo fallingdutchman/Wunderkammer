@@ -1,0 +1,21 @@
+# ---- 构建产物（只提交源码） ----
+*.exe
+*.o
+*.obj
+*.dll
+build/
+a.out
+
+# ---- Dev-C++ 工程残留（已弃用，改用 VS Code + GCC） ----
+*.dev
+*.layout
+Makefile.win
+
+# ---- 编辑器与工具 ----
+.vscode/*.log
+.workbuddy/
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
