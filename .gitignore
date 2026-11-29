@@ -11,9 +11,11 @@ a.out
 *.layout
 Makefile.win
 
+# ---- 草稿目录（本地随便写，不进版本库） ----
+sandbox/
+
 # ---- 编辑器与工具 ----
 .vscode/*.log
-.workbuddy/
 
 # ---- 系统 ----
 Thumbs.db

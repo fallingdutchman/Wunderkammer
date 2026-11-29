@@ -4,6 +4,7 @@
 
 仓库按**性质**分三层：课堂/课本练习（`basics/`）、洛谷题解（`luogu/`）、随手试验（`sandbox/`）。
 每个程序一个目录，里面**只有源码**（`main.c`，多版本时带后缀），构建产物统一落到 `build/`，不进版本库。
+`sandbox/` 只放临时草稿，写完就删或挪进正式目录，不提交。
 
 ---
 
@@ -61,10 +62,9 @@ TryToBeBeter/
 │   ├── P5715_sort_three/           # 三数排序
 │   ├── P5716_month_days/           # 月份天数
 │   ├── P5717_triangle_kinds/       # 三角形分类
-│   └── B2029_elephant_water/       # 大象喝水（体积换算，向上取整）
+│   └── B2029_elephant_water/        # 大象喝水（体积换算，向上取整）
 │
-└── sandbox/                # 临场试验、未完成草稿（不进构建检查）
-    └── array_stats_wip.c   # 数组统计 WIP：max 已写，min/sum/avg 待补
+└── sandbox/                # 临场试验、未完成草稿（不进构建检查，建了不提交）
 ```
 
 ---
@@ -115,7 +115,7 @@ gcc -std=gnu23 -Wall -Wextra main.c -o ../../build/main.exe
 - 目录名 `题号_简短题意`（洛谷）或 `知识点`（基础练习），**不用空格、不用中文**，命令行和脚本里少踩坑。
 - 每个程序目录只放源码，**一个程序一个 `main.c`**；同题多版本用 `alt_xxx.c` 后缀区分。
 - 构建产物（`*.exe` / `*.o` / `build/`）一律不进版本库，见 `.gitignore`。
-- 未完成的草稿放 `sandbox/`，用 `_wip` 后缀或注释标 TODO。
+- 未完成的草稿放 `sandbox/`，用 `_wip` 后缀或注释标 TODO；这个目录本身不进版本库。
 
 ## 许可证
 
