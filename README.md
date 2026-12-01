@@ -1,4 +1,4 @@
-# TryToBeBeter
+# Wunderkammer
 
 > 一个 C 语言学习者的题解与练习存档：从第一行 `printf` 到递归、函数分解与洛谷题解。
 
@@ -11,7 +11,7 @@
 ## 目录结构
 
 ```
-TryToBeBeter/
+Wunderkammer/
 ├── LICENSE
 ├── README.md
 ├── .gitignore              # 忽略 *.exe/*.o/build/
