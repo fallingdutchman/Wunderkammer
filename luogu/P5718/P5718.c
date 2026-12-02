@@ -2,27 +2,15 @@
 
 
 int main(void){
-    int n;
-    scanf("%d",&n);
-    int a[n];
+    int n,min;
+    scanf("%d%d",&n,&min);
 
-    int min_index=0;
-    for(int i=0;i<n;i++){
-        scanf(
-            i
-            ?" %d"
-            :"%d"
-                ,&a[i]
-        );
-
-        min_index=
-            a[min_index]>a[i]
-            ?i
-            :min_index
-        ;
+    for(int i=1,a;i<n;i++){
+        scanf("%d",&a);
+        if(a<min) min=a;
     }
 
-    printf("%d\n",a[min_index]);
+    printf("%d\n",min);
 
     return 0;
 }
