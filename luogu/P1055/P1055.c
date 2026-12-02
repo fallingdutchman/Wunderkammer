@@ -1,30 +1,29 @@
 #include <stdio.h>
+#include <ctype.h>
+
+#define ISBN_LEN        13      /*输入ISBN的长度*/
+#define ISBN_BUF        (ISBN_LEN+1)      /*存储ISBN的字符串大小*/
+#define DIGIT_PREFIX    (ISBN_LEN-2)        /*前缀用于算校验码的字符长度*/
+#define MOD_BASE        11      /*取模基数*/
+#define DIGIT_CHECK     (ISBN_LEN-1)        /*原始校验位的下标*/
 
 
 int main(void){
-    char ISBN[14];
-    char digits[11];
+    char isbn[ISBN_BUF];      /*接受输入的ISBN*/
+    scanf("%13s",isbn);
 
-    scanf("%13s",ISBN);
-
-    for(int i=0,j=0;i<9;i++){
-        if(ISBN[i]!='-'){
-            digits[j]=(ISBN[i]-'0');//这玩意咋这么难搞，你就不能自己乖乖躺进数组里吗
-            j++;
+    int sum=0;      /*求出正确的校验码*/
+    for(int i=0,weight=1;i<DIGIT_PREFIX;i++){
+        if(isdigit((unsigned char)isbn[i])){
+            sum+=(isbn[i]-'0')*weight++;
         }
     }
+    char correct_check_digit="0123456789X"[sum%=MOD_BASE];
 
-    int check_digit=0;
-    for(int i=1;i<=9;i++){
-        check_digit+=i*(digits[i]-'0');
-    }
-    check_digit%=11;// 余数是10要处理
-
-    if((ISBN[13]-'0')==check_digit){//到底是哪个笨蛋规定的用x表示数字10？
+    if(correct_check_digit==isbn[DIGIT_CHECK]){      /*分情况打印结果*/
         puts("Right");
     }else{
-        ISBN[13]=check_digit;
-        printf("%13s\n",ISBN);
+        printf("%.*s-%c\n",DIGIT_PREFIX,isbn,correct_check_digit);
     }
 
     return 0;
