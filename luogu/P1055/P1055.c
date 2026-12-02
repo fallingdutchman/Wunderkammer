@@ -23,7 +23,8 @@ int main(void){
     if(correct_check_digit==isbn[DIGIT_CHECK]){      /*分情况打印结果*/
         puts("Right");
     }else{
-        printf("%.*s-%c\n",DIGIT_PREFIX,isbn,correct_check_digit);
+        isbn[DIGIT_CHECK]=correct_check_digit;      /*我发现直接打印很麻烦，还是赋值后比较合适*/
+        printf("%s\n",isbn);
     }
 
     return 0;
