@@ -8,7 +8,7 @@
             "args": [
                 "-NoProfile",
                 "-Command",
-                "New-Item -ItemType Directory -Force -Path '${workspaceFolder}\\build\\${relativeFileDirname}' | Out-Null"
+                "New-Item -ItemType Directory -Force -Path '${workspaceFolder}\\build\\${relativeFileDirname}', '${workspaceFolder}\\build\\judge' | Out-Null"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
@@ -71,6 +71,7 @@
             "args": [
                 "-std=gnu23",
                 "-O2",
+                "-fexec-charset=GBK",
                 "${file}",
                 "-o",
                 "${workspaceFolder}\\build\\judge\\${fileBasenameNoExtension}.exe",
@@ -79,6 +80,7 @@
             "options": {
                 "cwd": "${workspaceFolder}"
             },
+            "dependsOn": "prep: 创建 build 输出目录",
             "problemMatcher": [
                 "$gcc"
             ],
@@ -86,7 +88,7 @@
                 "reveal": "always",
                 "panel": "shared"
             },
-            "detail": "提交前自查用：不开 -Wall，按 OJ 的习惯编译，避免本地习惯掩盖线上差异。"
+            "detail": "提交前自查用：不开 -Wall，按 OJ 的习惯编译（O2、-lm）；-fexec-charset=GBK 只影响本地显示中文，不影响线上评测。"
         },
         {
             "label": "check: 语法体检（不产出）",
