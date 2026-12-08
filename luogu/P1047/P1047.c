@@ -1,24 +1,23 @@
 #include <stdio.h>
+#include <stdbool.h>
 
 
 int main(void){
     int l,m;
     scanf("%d%d",&l,&m);
-    int a[l+1];
-    for(int i=0;i<=l;i++) a[i]=1;
+    bool has_tree[l+1];
+    for(int i=0;i<=l;i++) has_tree[i]=true;
+    int remain=l+1;
 
-    int start,stop;
-    for(int i=1;i<=m;i++){
-        scanf("%d%d",&start,&stop);
-        for(int j=start;j<=stop;j++){
-            a[j]=0;
+    for(int i=1,begin,end;i<=m;i++){
+        scanf("%d%d",&begin,&end);
+        for(int j=begin;j<=end;j++){
+            if(has_tree[j]) {remain--;}
+            has_tree[j]=false;
         }
     }
 
-    int sum=0;
-    for(int i=0;i<=l;i++) if(a[i]) sum++;
-
-    printf("%d",sum);
+    printf("%d\n",remain);
 
     return 0;
 }
