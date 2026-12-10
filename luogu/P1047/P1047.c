@@ -1,12 +1,13 @@
 #include <stdio.h>
 #include <stdbool.h>
+#include <string.h>
 
 
 int main(void){
     int l,m;
     scanf("%d%d",&l,&m);
     bool has_tree[l+1];
-    for(int i=0;i<=l;i++) has_tree[i]=true;
+    memset(has_tree,true,sizeof has_tree);
     int remain=l+1;
 
     for(int i=1,begin,end;i<=m;i++){
