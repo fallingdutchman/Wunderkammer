@@ -6,13 +6,12 @@
 int main(void){
     int w,x,h;
     scanf("%d%d%d",&w,&x,&h);
-    int q;
-    scanf("%d",&q);
-
     bool is_exist[w+1][x+1][h+1];
     memset(is_exist,true,sizeof is_exist);
-    int remain=w*x*h;
 
+    int q;
+    scanf("%d",&q);
+    int remain=w*x*h;
     for(int i=1,x1,y1,z1,x2,y2,z2;i<=q;i++){
         scanf("%d%d%d%d%d%d",&x1,&y1,&z1,&x2,&y2,&z2);
 
