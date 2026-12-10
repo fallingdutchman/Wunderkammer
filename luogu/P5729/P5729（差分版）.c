@@ -13,7 +13,7 @@ int main(void){
     for(int i=1,x1,y1,z1,x2,y2,z2;i<=q;i++){
         scanf("%d%d%d%d%d%d",&x1,&y1,&z1,&x2,&y2,&z2);
 
-        cut_count[x1][y1][z1]++;                  cut_count[x2+1][y2+1][z1]++;
+        cut_count[x1][y1][z1]++;                  cut_count[x2+1][y2+1][z1]++;/*太可怕了，三维差分真的是人脑能够处理的东西吗,ai太可怕了*/
         cut_count[x1][y2+1][z2+1]++;              cut_count[x2+1][y1][z2+1]++;
         cut_count[x2+1][y1][z1]--;                cut_count[x1][y2+1][z1]--;
         cut_count[x1][y1][z2+1]--;                cut_count[x2+1][y2+1][z2+1]--;
