@@ -8,8 +8,8 @@ int main(void){
     scanf("%d%d",&l,&m);
     bool has_tree[l+1];
     memset(has_tree,true,sizeof has_tree);
-    int remain=l+1;
 
+    int remain=l+1;
     for(int i=1,begin,end;i<=m;i++){
         scanf("%d%d",&begin,&end);
         for(int j=begin;j<=end;j++){
