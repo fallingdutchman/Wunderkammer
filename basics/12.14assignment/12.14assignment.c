@@ -13,6 +13,4 @@ int main(void){
     printf("%d\n%d\n",len_str,count_spaces);
     while(len_str--) putchar(string[len_str]);
     putchar('\n');
-
-    return 0;
 }
